@@ -2,6 +2,9 @@ The goal of our study is to find a method with which we can find a picking point
 
 This blog post first describes a computer vision method where no deep learning is used to try and solve this task and the reason why this method is not suffisticated enough to solve this problem. Then the deep learning method used to solve this problem is explained.  
 
+## prior work
+Describes prior work done on this topic
+
 ## probabilistic hough method
 Describes the method we first tried without using deep learning
 
