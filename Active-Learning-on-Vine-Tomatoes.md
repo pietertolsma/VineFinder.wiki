@@ -34,6 +34,9 @@ To start off, we need some manually annotated images. For this, we use [CVAT](ht
 Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
 In total, we input 12 augmented versions of the input and calculate a binary mask for each based on some threshold value. Next, all masks are summed and we set a threshold of 4, meaning that all pixels that had less than 4 predictions classified as gripping point are discarded.
 
+<img width="1007" alt="Screenshot 2022-06-07 at 13 46 49" src="https://user-images.githubusercontent.com/10885710/172371838-3bd0236f-ec03-4637-b1eb-222ec2633f70.png">
+
+
 ### Selection
 
 ### Retraining
