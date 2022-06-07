@@ -19,7 +19,9 @@ https://jacobgil.github.io/deeplearning/activelearning
 
 
 ## Method 
-Describes the method we use, how many samples we use to train, and the results we get
+### A method for calculating the mask
+Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
+In total, we input 12 augmented versions of the input and calculate a binary mask for each based on some threshold value. Next, all masks are summed and we set a threshold of 4, meaning that all pixels that had less than 4 predictions classified as gripping point are discarded.
 
 
 ## Does this method work?
