@@ -28,10 +28,13 @@ https://jacobgil.github.io/deeplearning/activelearning
 ### Seeding
 To start off, we need some manually annotated images. For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. In total, we annotated 60 images, where we use 50 images for train and 10 for test.
 
-### A method for calculating the mask
+### Generating self-annotated images
 Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
 In total, we input 12 augmented versions of the input and calculate a binary mask for each based on some threshold value. Next, all masks are summed and we set a threshold of 4, meaning that all pixels that had less than 4 predictions classified as gripping point are discarded.
 
+### Selection
+
+### Retraining
 
 ## Does this method work?
 Describes why this method works by using its kernels to explain a bit more
