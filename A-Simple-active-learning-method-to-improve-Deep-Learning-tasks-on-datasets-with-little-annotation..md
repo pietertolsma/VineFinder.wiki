@@ -6,7 +6,12 @@ This blog will first give an introduction to this topic. Then active learning is
 In the real world deep learning can be really suitable to automize certain processes. Unfortunately it is also often the case that to apply deep learning, we need allot of annotated data. This can be very difficult, time consuming and expensive. This is a problem we also encountered when trying to find picking points on tomato trunks with raw tomato images. The task description for a human is simple. Pick up the tomato trunk on the main branch where no side branch is located. For a human there are allot of possibilities and this description is enough to do the task. To explain this task to a computer is much more challenging. In this blog post we will focus on this problem and how to solve this using computer vision. An image of a tomato trunk like image…. is used as the input and the output needs to be a region or point where the tomato trunk can be picked up. We will use a very simple type of active learning to show that with this method it is possible to improve the performance of the neural network. 
 
 ## Active learning
-Describes the method we first tried without using deep learning
+Active learning is a method which can be used if there is access to a lot of data but it will be infeasible to annotate everything. In our example we have 770 of images from a tomato plant and we want to annotate these images with a pixel mask. A very useful tool to do this by hand is to use CVAT for example (https://github.com/openvinotoolkit/cvat). But every image takes around 3 minutes to annotate. Multiply this by the total amount of images, and it already takes 39 hours to annotate all the images without taking a break. With active learning the goal is to find a clever way to find data that we are going to annotate. In active learning there are to ways to find these images:
+-	Uncertainty sampling: Try to find images the model isn’t certain about, as a proxy of the model being wrong about the image.
+-	Diversity sampling: Try to find images that represent the diversity existing in the images that weren’t annotated yet.
+
+https://jacobgil.github.io/deeplearning/activelearning
+
 
 ## Method 
 Describes the method we use, how much samples we use to train and the results we get
