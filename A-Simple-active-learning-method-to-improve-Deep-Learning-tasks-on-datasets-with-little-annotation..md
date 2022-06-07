@@ -1,3 +1,8 @@
+Data labeling is a notoriously expensive and tedious activity, especially when it comes to image segmentation. In this post, we attempt to find out whether we can use active learning to efficiently train a UNet model on a tomato vine dataset.
+
+The objective is to train the model to predict appropriate gripping points on vine tomatoes; the spots where the main branch is the strongest (see figure below).
+![mask_image_12](https://user-images.githubusercontent.com/10885710/172363420-48b0238b-8c09-4d22-904f-1ad3d745ce1a.png)
+
 The goal of this blog post is to explain a simple active learning method that improves the performance of a neural network with a data set that has very little annotations. This method is applied on a data set with which we can find a picking point from a picture of a tomato branch. This picking point is the point where a robot arm can pick up this tomato branch without damaging this branch. This means it needs to find the place on the main branch where a tomato is not attached. A task which is pretty easy for the human eye. But not so easy for a computer. 
 
 This blog will first give an introduction to this topic. Then active learning is explained a bit further. Then the simple active learning method is explained and the results are shown and discussed. Lastly some other possible ways so solve the tomato picking problem are explained. 
