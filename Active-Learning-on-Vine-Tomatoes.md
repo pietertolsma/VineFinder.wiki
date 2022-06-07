@@ -10,6 +10,12 @@ This blog will first give an introduction to this topic. Then active learning is
 
 The task description for a human is simple. Pick up the tomato trunk on the main branch where no side branch is located. For a human, there are a lot of possibilities and this description is enough to do the task. To explain this task to a computer is much more challenging. In this blog post, we will focus on this problem and how to solve this using computer vision. An image of a tomato trunk-like image…. is used as the input and the output needs to be a region or point where the tomato trunk can be picked up. We will use a very simple type of active learning to show that with this method it is possible to improve the performance of the neural network. 
 
+## Dataset
+Explain a bit about the context and dataset details (include some tables)
+
+## UNet
+Explain why UNet is the appropriate model
+
 ## Active learning
 Active learning is a method that can be used if there is access to a lot of data but it will be infeasible to annotate everything. In our example, we have 770 of images from a tomato plant and we want to annotate these images with a pixel mask. A very useful tool to do this by hand is to use CVAT for example (https://github.com/openvinotoolkit/cvat). But every image takes around 3 minutes to annotate. Multiply this by the total amount of images, and it already takes 39 hours to annotate all the images without taking a break. With active learning, the goal is to find a clever way to find data that we are going to annotate. In active learning there are to ways to find these images:
 -	Uncertainty Sampling: Try to find images the model isn’t certain about, as a proxy of the model being wrong about the image.
