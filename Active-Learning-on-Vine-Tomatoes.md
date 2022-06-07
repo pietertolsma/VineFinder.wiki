@@ -26,7 +26,7 @@ https://jacobgil.github.io/deeplearning/activelearning
 
 ## Method 
 ### Seeding
-To start off, we need some manually annotated images. For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. 
+To start off, we need some manually annotated images. For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. In total, we annotated 60 images, where we use 50 images for train and 10 for test.
 
 ### A method for calculating the mask
 Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
