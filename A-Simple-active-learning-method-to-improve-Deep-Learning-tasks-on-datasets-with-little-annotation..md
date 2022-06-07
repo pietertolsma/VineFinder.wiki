@@ -23,5 +23,5 @@ Describes why this method works by using it's kernels to explain a bit more
 ## Discussion
 Explain what we learned
 
-# Another way to find a picking region on a tomato branch
+## Another way to find a picking region on a tomato branch
 
