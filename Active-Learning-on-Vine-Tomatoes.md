@@ -14,7 +14,7 @@ The task description for a human is simple. Pick up the tomato trunk on the main
 Explain a bit about the context and dataset details (include some tables)
 
 ## UNet
-Explain why UNet is the appropriate model
+Explain why [UNet](https://arxiv.org/abs/1505.04597) is the appropriate model
 ![UNet architecture](https://user-images.githubusercontent.com/10885710/172366201-4cd12846-f000-4890-8ff2-9bd692461dad.png)
 
 
@@ -45,4 +45,8 @@ Describes why this method works by using its kernels to explain a bit more
 Explain what we learned
 
 ## An alternative method to find a picking region on a tomato branch
+
+
+# References
+
 
