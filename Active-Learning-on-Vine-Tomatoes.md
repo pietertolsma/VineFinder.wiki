@@ -1,6 +1,6 @@
 
 ## Introduction
-Data labeling is a notoriously expensive and tedious activity, especially when it comes to image segmentation. In this post, we attempt to find out whether we can use active learning to efficiently train a UNet model on a tomato vine dataset.
+Data labeling is a notoriously expensive and tedious activity, especially when it comes to image segmentation. In this post, we attempt to find out whether we can use active learning to make efficient use of a large unlabeled collection of vine tomato images.
 
 The objective is to train the model to predict appropriate gripping points on vine tomatoes; the spots where the main branch is the strongest (see figure below).
 
@@ -25,6 +25,9 @@ https://jacobgil.github.io/deeplearning/activelearning
 
 
 ## Method 
+### Seeding
+To start off, we need some manually annotated images. For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. 
+
 ### A method for calculating the mask
 Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
 In total, we input 12 augmented versions of the input and calculate a binary mask for each based on some threshold value. Next, all masks are summed and we set a threshold of 4, meaning that all pixels that had less than 4 predictions classified as gripping point are discarded.
