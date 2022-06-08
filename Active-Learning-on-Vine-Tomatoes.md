@@ -6,7 +6,7 @@ The objective is to train the model to predict appropriate gripping points on vi
 
 ![Tomato vine segmentation example](https://user-images.githubusercontent.com/10885710/172363483-e31b5a97-8ad6-471f-ba58-4220e1065639.png)
 
-This blog will first give an introduction to this topic. Then active learning is explained a bit further. Then the simple active learning method is explained and the results are shown and discussed. Lastly, some other possible ways to solve the tomato picking problem are explained. 
+This blog will first give an introduction to this topic. Then active learning is explained a bit further. Then the simple active learning method is explained and the results are shown and discussed.
 
 The task description for a human is simple. Pick up the tomato trunk on the main branch where no side branch is located. For a human, there are a lot of possibilities and this description is enough to do the task. To explain this task to a computer is much more challenging. In this blog post, we will focus on this problem and how to solve this using computer vision. An image of a tomato trunk-like image…. is used as the input and the output needs to be a region or point where the tomato trunk can be picked up. We will use a very simple type of active learning to show that with this method it is possible to improve the performance of the neural network. 
 
@@ -36,8 +36,6 @@ In total, we input 12 augmented versions of the input and calculate a binary mas
 
 <img width="1148" alt="Generating self annotated images" src="https://user-images.githubusercontent.com/10885710/172372202-d427064b-2c71-42c0-af34-79769e2d2747.png">
 
-
-
 ### Selection
 
 ### Retraining
@@ -46,9 +44,10 @@ In total, we input 12 augmented versions of the input and calculate a binary mas
 Describes why this method works by using its kernels to explain a bit more
 
 ## Discussion
-Explain what we learned
+Explain what we learned and the questions that are left to answer
 
-## An alternative method to find a picking region on a tomato branch
+- How can you find an evaluation metric for this segmentation task to score how well it does?
+- When a metric is found, how well does this method work?
 
 
 # References
