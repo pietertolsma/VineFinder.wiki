@@ -21,7 +21,7 @@ The task in image segmentation is to take an image and devide it into several sm
 UNet has two paths. The first path is an encoder which is used to capture the context in the image. This encoder consists of convolutional and max pooling layers. The second path is the decoder path. This decoder consists of de transposed convolution layers. Between the encoder and decoder path there are skip connections that connect the previous outputs with the layer in the decoder blocks.
 
 ![UNet architecture](https://user-images.githubusercontent.com/10885710/172623967-1b91926a-7d92-4cc2-b621-f0d789088763.png)
-_[Source](https://arxiv.org/abs/1505.04597)_
+_[Image Source](https://arxiv.org/abs/1505.04597)_
 
 
 
