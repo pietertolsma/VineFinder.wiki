@@ -8,9 +8,13 @@ Our goal is to train the model to predict appropriate gripping points on vine to
 ![Tomato vine segmentation example](https://user-images.githubusercontent.com/10885710/172363483-e31b5a97-8ad6-471f-ba58-4220e1065639.png)
 
 ## Context and Dataset
-Originally, Aris BV provided us with hundreds of images of collections of vine tomatoes laying in a blue crate. With external help from Jens Zuurbier, we were able to get isolated images of single vine tomatoes.
+Originally, Aris BV provided us with hundreds of images of collections of vine tomatoes laying in a blue crate. This dataset was augmented by Jens Zuurbier, who created an automated way of saving the parts of the image that contain a single vine tomato. 
 
 ![Screenshot 2022-06-08 at 15 14 48](https://user-images.githubusercontent.com/10885710/172625754-77dd2538-269f-46c8-96b8-722435259620.png)
+
+We received the dataset unlabeled, which motivated us to look into efficient ways of annotating.
+For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. In total, we annotated 60 images, where we use 50 images for train and 10 for test.
+
 
 ## UNet
 Explain why [UNet](https://arxiv.org/abs/1505.04597) is the appropriate model
@@ -33,8 +37,6 @@ https://jacobgil.github.io/deeplearning/activelearning
 
 ## Method 
 ### Seeding
-To start off, we need some manually annotated images. For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmentations a little easier. In total, we annotated 60 images, where we use 50 images for train and 10 for test.
-
 ### Generating self-annotated images
 Given an input image, we found that the model is able to predict a better mask if we apply a series of transformations to the input image, and combine all predictions.
 In total, we input 12 augmented versions of the input and calculate a binary mask for each based on some threshold value. Next, all masks are summed and we set a threshold of 4, meaning that all pixels that had less than 4 predictions classified as gripping point are discarded.
