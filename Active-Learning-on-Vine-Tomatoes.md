@@ -55,10 +55,15 @@ In total, we input 12 augmented versions of the input and calculate a binary mas
 Describes why this method works by using its kernels to explain a bit more
 
 ## Discussion
-Explain what we learned and the questions that are left to answer
+In the limited time window, we are quite pleased with the results. As with any project, we are left with some open questions.
 
-- How can you find an evaluation metric for this segmentation task to score how well it does?
-- When a metric is found, how well does this method work?
+### Appropriate evaluation score
+Our segmentation task is somewhat nontrivial; we want to identify good picking points for the mechanical arm to latch on to, but we do not care so much if it does not find all the right points (since we only need one). Moreover, we want to punish the model if it identifies weak parts of the vine as good picking points.
+
+For this, a standard score such as dice loss does not provide us with the type of accuracy that we desire.
+
+### Detecting confidence
+Ideally, we would have a method to determine the confidence on predictions of unseen data. Using that, we could automatically select images where the model is uncertain and train the model on those type of images.
 
 
 # References
