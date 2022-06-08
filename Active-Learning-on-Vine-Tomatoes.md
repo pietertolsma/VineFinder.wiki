@@ -1,3 +1,4 @@
+_TL:DR; We investigate whether UNet is able to identify strong points on vine tomatoes where a mechanical arm can latch on to. Based on 60 labeled images, we get acceptable results within hours of training. Since the labeling process is expensive, we discuss possibilities for active learning to further increase the accuracy of this model._
 
 ## Introduction
 Data labeling is a notoriously expensive and tedious activity, especially when it comes to image segmentation. In this post, we attempt to find out whether we can use active learning to make efficient use of a large unlabeled collection of vine tomato images.
