@@ -44,6 +44,10 @@ In total, we input 12 augmented versions of the input and calculate a binary mas
 
 ### Retraining
 
+## Results
+![Results](https://user-images.githubusercontent.com/10885710/172622283-b7bd7313-f8ec-4860-8a92-0d2f06909398.png)
+
+
 ## Does this method work?
 Describes why this method works by using its kernels to explain a bit more
 
