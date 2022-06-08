@@ -3,16 +3,14 @@ _TL:DR; We investigate whether UNet is able to identify strong points on vine to
 ## Introduction
 Data labeling is a notoriously expensive and tedious activity, especially when it comes to image segmentation. In this post, we attempt to find out whether we can use active learning to make efficient use of a large unlabeled collection of vine tomato images.
 
-The objective is to train the model to predict appropriate gripping points on vine tomatoes; the spots where the main branch is the strongest (see figure below).
+Our goal is to train the model to predict appropriate gripping points on vine tomatoes; the spots where the main branch is the strongest (see figure below). The results of this project will be used for research on developing automated vine tomato pickers. 
 
 ![Tomato vine segmentation example](https://user-images.githubusercontent.com/10885710/172363483-e31b5a97-8ad6-471f-ba58-4220e1065639.png)
 
-This blog will first give an introduction to this topic. Then active learning is explained a bit further. Then the simple active learning method is explained and the results are shown and discussed.
+## Context and Dataset
+Originally, Aris BV provided us with hundreds of images of collections of vine tomatoes laying in a blue crate. With external help from Jens Zuurbier, we were able to get isolated images of single vine tomatoes.
 
-The task description for a human is simple. Pick up the tomato trunk on the main branch where no side branch is located. For a human, there are a lot of possibilities and this description is enough to do the task. To explain this task to a computer is much more challenging. In this blog post, we will focus on this problem and how to solve this using computer vision. An image of a tomato trunk-like image…. is used as the input and the output needs to be a region or point where the tomato trunk can be picked up. We will use a very simple type of active learning to show that with this method it is possible to improve the performance of the neural network. 
-
-## Dataset
-Explain a bit about the context and dataset details (include some tables)
+![Screenshot 2022-06-08 at 15 14 48](https://user-images.githubusercontent.com/10885710/172625754-77dd2538-269f-46c8-96b8-722435259620.png)
 
 ## UNet
 Explain why [UNet](https://arxiv.org/abs/1505.04597) is the appropriate model
