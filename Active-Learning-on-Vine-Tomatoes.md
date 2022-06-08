@@ -15,6 +15,10 @@ Explain a bit about the context and dataset details (include some tables)
 
 ## UNet
 Explain why [UNet](https://arxiv.org/abs/1505.04597) is the appropriate model
+
+The task in image segmentation is to take an image and devide it into several smaller fragments. So this means it needs to output an image of the same size but with the image devided into different segments. In our case it means that it needs to choose for every pixel if it is a picking points or not. The architecture of UNet is designed for this task. 
+UNet has two paths. The first path is an encoder which is used to capture the context in the image. This encoder consists of convolutional and max pooling layers. The second path is the decoder path. This decoder consists of de transposed convolution layers. Between the encoder and decoder path there are skip connections that connect the previous outputs with the layer in the decoder blocks.
+
 ![UNet architecture](https://user-images.githubusercontent.com/10885710/172366201-4cd12846-f000-4890-8ff2-9bd692461dad.png)
 
 
