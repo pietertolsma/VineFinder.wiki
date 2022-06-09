@@ -7,7 +7,7 @@ Our goal is to train the model to predict appropriate gripping points on vine to
 
 ![Tomato vine segmentation example](https://user-images.githubusercontent.com/10885710/172363483-e31b5a97-8ad6-471f-ba58-4220e1065639.png)
 
-## Context and Dataset
+### Context and Dataset
 Originally, Aris BV provided us with hundreds of images of collections of vine tomatoes laying in a blue crate. This dataset was augmented by Jens Zuurbier, who created an automated way of saving the parts of the image that contain a single vine tomato. 
 
 ![Screenshot 2022-06-08 at 15 14 48](https://user-images.githubusercontent.com/10885710/172625754-77dd2538-269f-46c8-96b8-722435259620.png)
