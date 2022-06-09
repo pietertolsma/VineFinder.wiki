@@ -19,11 +19,12 @@ For this, we use [CVAT](https://cvat.org), a tool that makes annotating segmenta
 ## UNet
 Explain why [UNet](https://arxiv.org/abs/1505.04597) is the appropriate model
 
-The task in image segmentation is to take an image and devide it into several smaller fragments. So this means it needs to output an image of the same size but with the image devided into different segments. In our case it means that it needs to choose for every pixel if it is a picking points or not. The architecture of UNet is designed for this task. 
-UNet has two paths. The first path is an encoder which is used to capture the context in the image. This encoder consists of convolutional and max pooling layers. The second path is the decoder path. This decoder consists of de transposed convolution layers. Between the encoder and decoder path there are skip connections that connect the previous outputs with the layer in the decoder blocks.
+The task of image segmentation is to take an image and devide it into several smaller fragments. So this means it needs to output an image of the same size but with the image devided into different segments. In our case it means that it needs to choose for every pixel if it is part of a picking region or not. The architecture of UNet is designed for this task. It was first designed for image medical image segmentation. But it worked so well that is now used for many other image segmentation tasks. Therefore we choose to use it for this segmentation task as well. 
+UNet has two paths. The first path is an encoder which is used to capture the context in the image. This encoder consists of convolutional and max pooling layers. The second path is the decoder path. This decoder consists of de transposed convolution layers. Between the encoder and decoder path there are skip connections that connect the previous outputs with the layer in the decoder blocks. So UNet first learns a feature mapping of an image, then it uses this same feature mapping to expand this vector to a segmented image.
 
 ![UNet architecture](https://user-images.githubusercontent.com/10885710/172623967-1b91926a-7d92-4cc2-b621-f0d789088763.png)
 _[Image Source](https://arxiv.org/abs/1505.04597)_
+
 
 
 
@@ -67,5 +68,5 @@ Ideally, we would have a method to determine the confidence on predictions of un
 
 
 # References
-
+https://towardsdatascience.com/u-net-b229b32b4a71#:~:text=Convolutional%20Neural%20Networks%20gave%20decent,in%20many%20other%20fields%20after.
 
